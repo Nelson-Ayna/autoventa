@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoVentas - Panel Principal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <!-- Navbar con scroll -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-success fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="panel.html">
+                <img src="img/logo.png" alt="AutoVentas" width="40" height="40" class="d-inline-block align-text-top rounded-circle">
+                AutoVentas
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="panel.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="vehiculos.html">Vehículos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="financiamiento.html">Financiamiento</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="agenda.html">Agenda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-warning" href="index.html">Cerrar Sesión</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Espacio para el navbar fijo -->
+    <div style="height: 80px;"></div>
+
+    <main class="container mt-4">
+        <h2 class="text-center mb-4">Panel Principal</h2>
+        <div class="row">
+            <!-- Card 1: Vehículos Disponibles -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow">
+                    <img src="img/autos.jpg" class="card-img-top" alt="Vehículos" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">🚗 Vehículos Disponibles</h5>
+                        <p class="card-text">Explora nuestra lista de vehículos con información detallada de marca, modelo, año y precio.</p>
+                        <a href="vehiculos.html" class="btn btn-success">Ver Vehículos</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2: Calculadora de Financiamiento -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow">
+                    <img src="img/financiamiento.jpg" class="card-img-top" alt="Financiamiento" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">💰 Calculadora de Financiamiento</h5>
+                        <p class="card-text">Calcula el valor de tus cuotas según el precio del vehículo, cuota inicial y plazo.</p>
+                        <a href="financiamiento.html" class="btn btn-success">Calcular</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3: Agenda de Pruebas -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow">
+                    <img src="img/agenda.jpg" class="card-img-top" alt="Agenda" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">📅 Agenda de Pruebas</h5>
+                        <p class="card-text">Reserva una fecha para realizar una prueba de manejo con el vehículo que desees.</p>
+                        <a href="agenda.html" class="btn btn-success">Ver Agenda</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-success text-white text-center py-3 mt-5">
+        &copy; 2026 - AutoVentas - Todos los derechos reservados
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
